@@ -2,7 +2,7 @@
   "app": "foliant",
   "versionCode": 101,
   "versionName": "0.3.0",
-  "apk": "https://github.com/alks-sm/releases/releases/download/foliant-v0.3.0/foliant-0.3.0.apk",
+  "apk": "https://github.com/alks-sm-apps/releases/releases/download/foliant-v0.3.0/foliant-0.3.0.apk",
   "sha256": "0b1f4d8b5bfe3808a44da844b4188580094fc9058fdbdba081c73898270a560c",
   "size": 14224810,
   "notes": "- Режим отладки: «⋮ → Режим отладки», журнал за сутки архивом `foliant-debug.zip` в выбранной папке; метка «Отладка» в шапке, карточка в «Ещё».\n- Синхронизация через папку переведена на общий модуль — формат файлов прежний, папка `.reader-sync` читается как раньше.",
